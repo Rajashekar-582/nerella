@@ -1,6 +1,6 @@
 # Rajashekar Nerella — Portfolio
 
-Personal portfolio website of **Rajashekar Nerella**, Data Engineer at Quadrant Technologies, Hyderabad.
+Personal portfolio website of **Rajashekar Nerella**, Data Engineer, Hyderabad.
 
 - Live site: https://rajashekar-582.github.io/nerella/
 
